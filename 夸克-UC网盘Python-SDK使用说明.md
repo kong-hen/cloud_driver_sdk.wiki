@@ -102,7 +102,7 @@ status, result = quark_folder.create_folder(
 
 ---
 
-## 5. 分享转存（UC网盘不支持）
+## 5. 分享转存（UC网盘不支持转存）
 
 ### 5.1 创建转存实例
 
