@@ -1,4 +1,4 @@
-# Quark 网盘 Python 库使用文档
+# Quark/Uc 网盘 Python 库使用文档
 
 ## 1. 配置与初始化
 
@@ -102,7 +102,7 @@ status, result = quark_folder.create_folder(
 
 ---
 
-## 5. 分享转存
+## 5. 分享转存（UC网盘不支持）
 
 ### 5.1 创建转存实例
 
