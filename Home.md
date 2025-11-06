@@ -29,7 +29,7 @@ Uc | UC网盘  [Uc.md](./夸克(UC)网盘Python-SDK使用说明)
 
 Yun139 | 移动云盘  [Yun139.md](./移动网盘Python-SDK使用说明)
 
-Lanzou | 蓝奏云  [Lanzou.md](./Lanzou.md)
+Lanzou | 蓝奏云  [Lanzou.md](./蓝奏云-Python-SDK-库使用文档)
 
 
 ---
