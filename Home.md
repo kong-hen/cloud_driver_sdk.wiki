@@ -25,9 +25,9 @@ pip install -r requirements.txt
 
 Quark | 夸克网盘  [Quark.md](./夸克(UC)网盘Python-SDK使用说明)
 
-Uc | UC网盘  [Uc.md](./Uc.md)
+Uc | UC网盘  [Uc.md](./夸克(UC)网盘Python-SDK使用说明)
 
-Yun139 | 移动云盘  [Yun139.md](./Yun139.md)
+Yun139 | 移动云盘  [Yun139.md](./移动网盘Python-SDK使用说明)
 
 Lanzou | 蓝奏云  [Lanzou.md](./Lanzou.md)
 
